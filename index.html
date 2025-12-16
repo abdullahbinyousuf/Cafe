@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIO de Goût - Fine Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <a href="#" class="logo">Cafe RIO<span>.</span></a>
+            
+            <!-- Desktop Nav -->
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+                <a href="#reservations" class="btn-reserve">Book a Table</a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="mobile-toggle" id="mobileToggle">
+                <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+                <svg class="close-icon hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <a href="#reservations">Reservations</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-bg">
+            <img src="https://picsum.photos/id/431/1920/1080" alt="Restaurant Ambience">
+            <div class="overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h2 class="subtitle">Est. 1998</h2>
+            <h1 class="hero-title">Where Taste <br> Meets Tradition</h1>
+            <p class="hero-description">
+                Experience culinary artistry in the heart of the city. A symphony of flavors tailored for the modern palate.
+            </p>
+            <div class="hero-buttons">
+                <a href="#reservations" class="btn btn-primary">Reserve Table</a>
+                <a href="#menu" class="btn btn-secondary">View Menu</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://picsum.photos/id/225/600/800" alt="Chef plating dish">
+                    <div class="decor-border"></div>
+                    <div class="decor-bg"></div>
+                </div>
+                <div class="about-content">
+                    <h2 class="section-subtitle">Our Story</h2>
+                    <h3 class="section-title">A Passion for Flavor</h3>
+                    <p class="about-text">
+                        Founded by Chef Antoine Mercier, Maison de Goût was born from a desire to bridge the gap between classic French technique and modern, global ingredients. Every dish tells a story of travel, tradition, and innovation.
+                    </p>
+                    <p class="about-text">
+                        We believe in sustainability, sourcing 80% of our produce from local organic farms. Our kitchen is a playground where respect for ingredients meets unbridled creativity.
+                    </p>
+                    <div class="chef-info">
+                        <img src="https://picsum.photos/id/64/100/100" alt="Chef Antoine" class="chef-avatar">
+                        <div>
+                            <p class="chef-name">Antoine Mercier</p>
+                            <p class="chef-title">Executive Chef</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="menu-bg"></div>
+        
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Culinary Excellence</h2>
+                <h3 class="section-title">Our Menu</h3>
+                <div class="divider"></div>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="starter">Starters</button>
+                <button class="category-tab" data-category="main">Mains</button>
+                <button class="category-tab" data-category="dessert">Desserts</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be dynamically loaded -->
+            </div>
+            
+            <div class="menu-note">
+                <p>
+                    Please inform your server of any allergies. <br>
+                    A discretionary service charge of 12.5% will be added to your bill.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-subtitle">Visual Feast</h2>
+                <h3 class="section-title">The Atmosphere</h3>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://www.shutterstock.com/image-photo/delightful-latte-heartshaped-foam-served-600nw-2527737093.jpg" alt="Delightful Latte">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/id/425/600/600" alt="Coffee">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://picsum.photos/id/493/600/600" alt="Food detail">
+                </div>
+                <div class="gallery-item wide">
+                    <img src="https://picsum.photos/id/431/1200/600" alt="Restaurant wide">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section id="reservations" class="reservations-section">
+        <div class="decor-circle-1"></div>
+        <div class="decor-circle-2"></div>
+
+        <div class="container">
+            <div class="reservations-grid">
+                
+                <!-- Text Content -->
+                <div class="reservations-content">
+                    <h2 class="section-subtitle">Book Your Table</h2>
+                    <h3 class="section-title">Experience the Extraordinary</h3>
+                    <p class="reservations-text">
+                        Whether you're celebrating a special occasion or seeking a quiet evening of gastronomic pleasure, 
+                        Maison de Goût promises an unforgettable dining experience.
+                    </p>
+                    <div class="opening-hours">
+                        <h4>Opening Hours</h4>
+                        <ul>
+                            <li><span>Tue - Thu</span> <span>17:00 - 22:00</span></li>
+                            <li><span>Fri - Sat</span> <span>17:00 - 23:00</span></li>
+                            <li><span>Sunday</span> <span>17:00 - 22:00</span></li>
+                            <li class="closed"><span>Monday</span> <span>Closed</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="reservation-form-wrapper">
+                    <div id="successMessage" class="success-message hidden">
+                        <div class="success-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                            </svg>
+                        </div>
+                        <h4>Reservation Confirmed</h4>
+                        <p>We look forward to welcoming you, <span id="guestName"></span>.</p>
+                        <button onclick="resetForm()" class="reset-link">Make another booking</button>
+                    </div>
+
+                    <form id="reservationForm" class="reservation-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Date</label>
+                                <input type="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Time</label>
+                                <select name="time" required>
+                                    <option value="">Select Time</option>
+                                    <option value="17:00">5:00 PM</option>
+                                    <option value="17:30">5:30 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Guests</label>
+                            <select name="guests">
+                                <option value="1">1 People</option>
+                                <option value="2" selected>2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6">6 People</option>
+                                <option value="7">7 People</option>
+                                <option value="8">8 People</option>
+                                <option value="9+">Larger Party (Call us)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" name="name" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone</label>
+                                <input type="tel" name="phone" placeholder="+1 (555) 000-0000" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <span class="submit-text">Confirm Reservation</span>
+                            <span class="submit-loading hidden">Confirming...</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 class="section-title">Visit Us</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Ground Floor, House- 30, Road-7, Niketon, Dhaka 1212</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>01855726277</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>reservations@caferio.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Map Placeholder -->
+                <div class="map-placeholder">
+                    <img src="https://picsum.photos/id/10/800/600" alt="Map Location">
+                    <div class="map-overlay">
+                        <div class="map-label">Find us on Google Maps</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <a href="#" class="footer-logo">Cafe RIO<span>.</span></a>
+            <p class="footer-text">
+                Where Taste Meets Tradition. <br>
+                Experience the finest dining in the heart of the city.
+            </p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+            <p class="copyright">
+                &copy; 2025 Cafe RIO de Goût. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
